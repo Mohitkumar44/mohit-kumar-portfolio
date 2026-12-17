@@ -116,9 +116,13 @@ const HeroSection = () => {
               />
           </div>
 
-          <p className="text-base md:text-lg text-foreground/90 mb-3 max-w-xl font-medium">
-            Information Technology Student · Competitive Programmer
-          </p>
+          <ul aria-label="Technical focus areas" className="flex flex-wrap items-center gap-2 mb-4 max-w-xl">
+            {["Information Technology Student", "Competitive Programmer", "C++", "Data Structures & Algorithms", "Frontend Development"].map((item) => (
+              <li key={item} className="rounded-md border border-primary/25 bg-primary/5 px-3 py-1.5 text-xs sm:text-sm font-medium leading-snug text-foreground/90">
+                {item}
+              </li>
+            ))}
+          </ul>
           <p className="text-sm md:text-base text-muted-foreground mb-6 max-w-xl leading-relaxed">
             I solve algorithmic problems using C++ and build responsive web applications while developing my software engineering skills.
           </p>
