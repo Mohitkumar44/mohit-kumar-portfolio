@@ -44,11 +44,11 @@ const AboutSection = () => {
           >
             <p className="text-muted-foreground leading-relaxed mb-5">
               I&apos;m an Information Technology undergraduate at Rajkiya Engineering College, Banda, focused on
-              competitive programming and full-stack web development.
+              competitive programming and frontend web development.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-5">
-              I write clean, efficient C++ for algorithmic problems and build responsive React interfaces with
-              Tailwind CSS. I care about scalable code, thoughtful UX, and continuous learning.
+              I use C++ for algorithmic problem solving and independently build frontend interfaces with HTML, CSS, and JavaScript.
+              I also explore full-stack applications with AI assistance while learning the underlying technologies.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Actively seeking internship and SDE opportunities where I can contribute, ship real products, and grow
