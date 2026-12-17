@@ -96,7 +96,9 @@ const GitHubSection = () => {
 
           {/* Graph area — tinted inner container */}
           <div className="px-6 py-6">
-            <div className="rounded-xl border border-border/60 bg-secondary/30 dark:bg-secondary/20 px-5 py-6 overflow-x-auto flex justify-center">
+            <div className="rounded-xl border border-border/60 bg-secondary/30 dark:bg-secondary/20 px-3 sm:px-5 py-6 overflow-x-auto">
+              <div className="w-max min-w-full flex justify-center">
+                <div className="w-max shrink-0 [&>article]:!w-max [&>article]:!max-w-none">
               <GitHubCalendar
                 username={GITHUB_USERNAME}
                 theme={calendarTheme}
@@ -106,6 +108,8 @@ const GitHubSection = () => {
                 blockMargin={4}
                 errorMessage="Unable to load GitHub contributions right now."
               />
+                </div>
+              </div>
             </div>
           </div>
         </motion.div>
