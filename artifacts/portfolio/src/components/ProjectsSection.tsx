@@ -130,7 +130,7 @@ const ProjectsSection = () => {
               More Projects Coming Soon
             </h3>
             <p className="text-muted-foreground text-sm max-w-xs">
-              I&apos;m actively building new full-stack and DSA-driven projects. Check back soon or follow my
+              I&apos;m building frontend and DSA projects and exploring full-stack development with AI assistance. Check back soon or follow my
               GitHub for updates.
             </p>
             <a
