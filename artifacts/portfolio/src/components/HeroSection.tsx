@@ -118,7 +118,7 @@ const HeroSection = () => {
             <br />
             <span className="text-xl md:text-2xl lg:text-3xl font-semibold">
               <TypewriterText
-                phrases={["Data Structures & Algorithms", "Full Stack Developer", "AI Engineer"]}
+                phrases={["Data Structures & Algorithms", "Frontend Development", "C++ Problem Solving"]}
                 className="text-muted-foreground"
               />
             </span>
@@ -184,7 +184,7 @@ const HeroSection = () => {
             <div className="relative w-64 h-72 md:w-80 md:h-96 rounded-2xl overflow-hidden glow-border">
               <img
                 src={profileImg}
-                alt="Mohit Kumar — B.Tech IT Student and Full Stack Developer"
+                alt="Mohit Kumar — B.Tech IT Student and Frontend Developer"
                 className="w-full h-full object-cover"
                 loading="eager"
               />
