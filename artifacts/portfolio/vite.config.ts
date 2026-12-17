@@ -56,6 +56,16 @@ export default defineConfig({
   build: {
     outDir: path.resolve(import.meta.dirname, 'dist/public'),
     emptyOutDir: true,
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (!id.includes("/node_modules/")) return;
+          if (/\/node_modules\/(react|react-dom|scheduler)\//.test(id)) return "react-core";
+          if (/\/node_modules\/(framer-motion|motion-dom|motion-utils)\//.test(id)) return "animation";
+          if (/\/node_modules\/(recharts|d3-[^/]+|victory-vendor)\//.test(id)) return "charts";
+        },
+      },
+    },
   },
   server: {
     port,
