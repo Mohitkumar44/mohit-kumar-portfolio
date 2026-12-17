@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { useState, useEffect, useMemo, useRef } from "react";
+import { useState, useEffect, useRef } from "react";
 import { ArrowDown, ArrowRight, Download, Github, Linkedin, Code } from "lucide-react";
 import profileImg from "@/assets/profile.png";
 
@@ -25,10 +25,6 @@ const TypewriterText = ({
   const [isTyping, setIsTyping] = useState(true);
   const timerRef = useRef<number | undefined>(undefined);
 
-  const longestPhrase = useMemo(
-    () => phrases.reduce((a, b) => (a.length >= b.length ? a : b), ""),
-    [phrases]
-  );
 
   useEffect(() => {
     const currentPhrase = phrases[phraseIndex];
@@ -56,11 +52,8 @@ const TypewriterText = ({
   }, [displayed, isTyping, phraseIndex, phrases, typeSpeed, eraseSpeed, pauseDuration, loop]);
 
   return (
-    <span className="relative inline-block whitespace-nowrap">
-      <span className="invisible whitespace-nowrap" aria-hidden="true">
-        {longestPhrase}
-      </span>
-      <span className={`absolute left-0 top-0 whitespace-nowrap ${className}`}>
+    <span className="relative block min-w-0 min-h-[2.6em] sm:min-h-[1.4em]">
+      <span className={`break-words ${className}`}>
         {displayed}
         <span
           className="inline-block w-[3px] h-[1em] bg-primary align-middle ml-1 animate-blink-cursor"
@@ -82,7 +75,7 @@ const HeroSection = () => {
     <section
       id="home"
       aria-label="Introduction"
-      className="relative min-h-dvh flex items-center section-padding pt-32 overflow-hidden"
+      className="relative min-h-dvh flex items-center section-padding pt-24 pb-16 overflow-hidden"
     >
       {/* Ambient background glow */}
       <div
@@ -93,15 +86,15 @@ const HeroSection = () => {
         <div className="absolute bottom-1/4 -right-24 w-96 h-96 rounded-full bg-primary/5 blur-3xl" />
       </div>
 
-      <div className="max-w-7xl mx-auto w-full grid md:grid-cols-2 gap-12 items-center">
+      <div className="max-w-7xl mx-auto w-full grid lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] gap-8 lg:gap-12 items-center">
         {/* Left - Text */}
         <motion.div
           initial={{ opacity: 0, x: -50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.7 }}
-          className="order-2 md:order-1"
+          className="order-2 lg:order-1 min-w-0"
         >
-          <div className="inline-flex items-center gap-2 mb-6 px-3 py-1.5 rounded-full border border-primary/30 bg-primary/5">
+          <div className="inline-flex items-center gap-2 mb-4 px-3 py-1.5 rounded-full border border-primary/30 bg-primary/5">
             <span className="relative flex h-2 w-2">
               <span className="absolute inline-flex h-full w-full rounded-full bg-primary opacity-75 animate-ping" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
@@ -110,28 +103,27 @@ const HeroSection = () => {
           </div>
 
           <h1
-            className="text-4xl md:text-6xl lg:text-7xl font-heading font-bold leading-[1.05] mb-6 tracking-tight"
+            className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-heading font-bold leading-[1.1] mb-3 tracking-tight"
             aria-label="Mohit Kumar — Information Technology Student and Competitive Programmer"
           >
             <span className="text-foreground">Mohit </span>
             <span className="text-primary">Kumar</span>
-            <br />
-            <span className="text-xl md:text-2xl lg:text-3xl font-semibold">
-              <TypewriterText
-                phrases={["Data Structures & Algorithms", "Frontend Development", "C++ Problem Solving"]}
-                className="text-muted-foreground"
-              />
-            </span>
           </h1>
+          <div className="text-xl md:text-2xl font-semibold mb-4 leading-snug">
+              <TypewriterText
+                phrases={["DSA Enthusiast", "Frontend Developer", "C++ Problem Solver"]}
+                className="text-primary"
+              />
+          </div>
 
           <p className="text-base md:text-lg text-foreground/90 mb-3 max-w-xl font-medium">
-            Information Technology Student · Competitive Programmer · C++ · Data Structures &amp; Algorithms · Frontend Development
+            Information Technology Student · Competitive Programmer
           </p>
-          <p className="text-sm md:text-base text-muted-foreground mb-8 max-w-xl leading-relaxed">
-            I enjoy solving algorithmic problems, building responsive web applications, and continuously improving my software engineering skills.
+          <p className="text-sm md:text-base text-muted-foreground mb-6 max-w-xl leading-relaxed">
+            I solve algorithmic problems using C++ and build responsive web applications while developing my software engineering skills.
           </p>
 
-          <div className="flex flex-wrap gap-3 mb-8">
+          <div className="flex flex-wrap gap-3 mb-5">
             <a
               href="/resume.pdf"
               download
@@ -170,7 +162,7 @@ const HeroSection = () => {
           initial={{ opacity: 0, x: 50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.7, delay: 0.2 }}
-          className="order-1 md:order-2 flex justify-center"
+          className="order-1 lg:order-2 flex justify-center min-w-0"
         >
           <motion.div
             animate={{ y: [0, -12, 0] }}
