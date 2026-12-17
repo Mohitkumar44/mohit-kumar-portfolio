@@ -40,8 +40,7 @@ const groups: SkillGroup[] = [
     items: [
       { name: "HTML", Icon: FileType },
       { name: "CSS", Icon: Palette },
-      { name: "React", Icon: Atom },
-      { name: "Tailwind CSS", Icon: Wind },
+      { name: "JavaScript", Icon: Braces },
     ],
   },
   {
@@ -50,8 +49,17 @@ const groups: SkillGroup[] = [
       { name: "Git", Icon: GitBranch },
       { name: "GitHub", Icon: Github },
       { name: "VS Code", Icon: MonitorPlay },
-      { name: "Linux", Icon: ServerCog },
+      { name: "Vercel", Icon: MonitorPlay },
+      { name: "Netlify", Icon: MonitorPlay },
     ],
+  },
+  {
+    category: "Basic Familiarity",
+    items: [{ name: "Supabase", Icon: ServerCog }],
+  },
+  {
+    category: "Exploring",
+    items: [{ name: "React", Icon: Atom }, { name: "Tailwind CSS", Icon: Wind }],
   },
 ];
 
@@ -67,7 +75,7 @@ const SkillsSection = () => {
         >
           <p className="text-primary text-sm font-medium mb-2">Skills</p>
           <h2 className="text-3xl md:text-5xl font-heading font-bold mb-12 tracking-tight">
-            My <span className="text-gradient">Expertise</span>
+            My <span className="text-gradient">Skills</span>
           </h2>
         </motion.div>
 
