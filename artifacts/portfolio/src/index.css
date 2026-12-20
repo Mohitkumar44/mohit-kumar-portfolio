@@ -272,8 +272,11 @@ main p.leading-relaxed,
 main p.text-muted-foreground.max-w-2xl,
 main p.text-muted-foreground.max-w-xs,
 footer p.text-muted-foreground.max-w-xs {
-  text-align: start;
-  text-align-last: auto;
+  text-align: justify;
+  text-align-last: start;
+  text-justify: inter-word;
+  -webkit-hyphens: auto;
+  hyphens: auto;
   text-wrap: pretty;
   word-spacing: normal;
   overflow-wrap: break-word;
@@ -284,4 +287,14 @@ footer p.text-muted-foreground.max-w-xs {
   width: max-content;
   min-width: 0;
   margin-inline: auto;
+}
+
+@media (max-width: 767px) {
+  main p.leading-relaxed,
+  main p.text-muted-foreground.max-w-2xl,
+  main p.text-muted-foreground.max-w-xs,
+  footer p.text-muted-foreground.max-w-xs {
+    font-size: 0.875rem;
+    line-height: 1.65;
+  }
 }
