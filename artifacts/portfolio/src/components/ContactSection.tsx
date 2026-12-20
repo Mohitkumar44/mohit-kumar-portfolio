@@ -85,9 +85,9 @@ const ContactSection = () => {
           </h2>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
           <motion.div
-            initial={{ opacity: 0, x: -30 }}
+            initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
@@ -108,7 +108,7 @@ const ContactSection = () => {
                     </div>
                     <div className="min-w-0 flex-1">
                       <p className="text-xs uppercase tracking-wider text-muted-foreground">{label}</p>
-                      <p className="text-sm text-foreground truncate">{value}</p>
+                      <p className="text-sm text-foreground break-all md:truncate">{value}</p>
                     </div>
                   </>
                 );
@@ -119,12 +119,12 @@ const ContactSection = () => {
                         href={href}
                         target={href.startsWith("http") ? "_blank" : undefined}
                         rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
-                        className="flex items-center gap-4 flex-1 glass-card rounded-xl p-4 hover:glow-border hover:-translate-y-0.5 transition-all"
+                        className="flex items-center gap-4 flex-1 min-w-0 glass-card rounded-xl p-4 hover:glow-border hover:-translate-y-0.5 transition-all"
                       >
                         {inner}
                       </a>
                     ) : (
-                      <div className="flex items-center gap-4 flex-1 glass-card rounded-xl p-4">
+                      <div className="flex items-center gap-4 flex-1 min-w-0 glass-card rounded-xl p-4">
                         {inner}
                       </div>
                     )}
@@ -146,11 +146,11 @@ const ContactSection = () => {
 
           <motion.form
             onSubmit={handleSubmit}
-            initial={{ opacity: 0, x: 30 }}
+            initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="glass-card rounded-2xl p-6 md:p-8 space-y-5"
+            className="min-w-0 glass-card rounded-2xl p-6 md:p-8 space-y-5"
             aria-label="Contact form"
           >
             <div>
