@@ -53,11 +53,13 @@ const ContactSection = () => {
         SERVICE_ID,
         TEMPLATE_ID,
         {
+          name: formData.name,
+          email: formData.email,
           from_name: formData.name,
           from_email: formData.email,
           message: formData.message,
         },
-        PUBLIC_KEY
+        { publicKey: PUBLIC_KEY }
       );
       setSent(true);
       setFormData({ name: "", email: "", message: "" });
