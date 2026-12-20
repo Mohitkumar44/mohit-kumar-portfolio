@@ -272,11 +272,9 @@ main p.leading-relaxed,
 main p.text-muted-foreground.max-w-2xl,
 main p.text-muted-foreground.max-w-xs,
 footer p.text-muted-foreground.max-w-xs {
-  text-align: justify;
-  text-align-last: start;
-  text-justify: inter-word;
-  -webkit-hyphens: auto;
-  hyphens: auto;
+  text-align: start;
+  text-align-last: auto;
+  hyphens: manual;
   text-wrap: pretty;
   word-spacing: normal;
   overflow-wrap: break-word;
