@@ -86,7 +86,7 @@ const HeroSection = () => {
         <div className="absolute bottom-1/4 -right-24 w-96 h-96 rounded-full bg-primary/5 blur-3xl" />
       </div>
 
-      <div className="max-w-7xl mx-auto w-full grid lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] gap-8 lg:gap-12 items-center">
+      <div className="max-w-7xl mx-auto w-full min-w-0 grid grid-cols-1 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] gap-8 lg:gap-12 items-center">
         {/* Left - Text */}
         <motion.div
           initial={{ opacity: 0, x: -50 }}
@@ -177,7 +177,7 @@ const HeroSection = () => {
               aria-hidden="true"
               className="absolute -inset-6 rounded-[2rem] bg-primary/20 blur-3xl"
             />
-            <div className="relative w-64 h-72 md:w-80 md:h-96 rounded-2xl overflow-hidden glow-border">
+            <div className="relative w-64 max-w-[calc(100vw-4rem)] h-72 md:w-80 md:h-96 rounded-2xl overflow-hidden glow-border">
               <img
                 src={profileImg}
                 alt="Mohit Kumar — B.Tech IT Student and Frontend Developer"
