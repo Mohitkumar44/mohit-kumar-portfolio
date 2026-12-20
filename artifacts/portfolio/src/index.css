@@ -267,13 +267,15 @@
   #contact li > .glass-card { min-width: 0; }
 }
 
-/* Keep prose aligned on both edges without stretching the final line. */
+/* Keep prose readable with natural spacing and balanced wrapping. */
 main p.leading-relaxed,
 main p.text-muted-foreground.max-w-2xl,
 main p.text-muted-foreground.max-w-xs,
 footer p.text-muted-foreground.max-w-xs {
-  text-align: justify;
-  text-align-last: start;
+  text-align: start;
+  text-align-last: auto;
+  text-wrap: pretty;
+  word-spacing: normal;
   overflow-wrap: break-word;
 }
 /* Center the calendar when it fits; retain local scrolling on narrow screens. */
