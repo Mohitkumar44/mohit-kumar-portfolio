@@ -249,3 +249,20 @@
 .animate-blink-cursor {
   animation: blink-cursor 0.8s step-end infinite;
 }
+
+/* Mobile: establish a definite viewport width and keep intrinsic content local. */
+@media (max-width: 767px) {
+  #root { width: 100%; max-width: 100%; min-width: 0; }
+  #root main { width: 100%; min-width: 0; overflow-x: clip; }
+  #root main > section { width: 100%; min-width: 0; box-sizing: border-box; }
+  #root main > section > .max-w-7xl { width: 100%; min-width: 0; }
+  #root main .grid > * { min-width: 0; }
+  #root main .section-padding { padding-inline: 1rem; }
+  #education > .max-w-7xl { padding-inline: 0; }
+  #education .max-w-3xl { width: 100%; }
+  #education li { padding-left: 2.75rem; }
+  #education li > .glass-card { width: 100%; padding: 1rem; }
+  #github .overflow-x-auto, #leetcode .overflow-x-auto { max-width: 100%; min-width: 0; }
+  #leetcode .stat-card { padding: 0.75rem; overflow-wrap: anywhere; }
+  #contact li > .glass-card { min-width: 0; }
+}
