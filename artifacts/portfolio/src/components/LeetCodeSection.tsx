@@ -369,7 +369,7 @@ const ActivityHeatmap = ({
         </div>
       </div>
 
-      <div className="overflow-x-auto pb-2">
+      <div className="w-full min-w-0 max-w-full overflow-x-auto pb-2">
         <div className="inline-block min-w-full">
           <div
             className="grid text-[10px] text-muted-foreground mb-1 ml-6"
@@ -582,7 +582,7 @@ const LeetCodeSection = () => {
             ) : (
               <>
                 {/* Main grid: circular + difficulty bars */}
-                <div className="grid md:grid-cols-2 gap-8 items-center mb-10">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center mb-10">
                   <div className="flex justify-center">
                     {loading || !data ? (
                       <div className="w-[180px] h-[180px] rounded-full bg-secondary/40 animate-pulse" />
