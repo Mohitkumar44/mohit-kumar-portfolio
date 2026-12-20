@@ -93,7 +93,7 @@ const Navbar = () => {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       aria-label="Primary"
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 max-w-[100vw] z-50 transition-all duration-300 ${
         scrolled
           ? "backdrop-blur-xl bg-background/70 border-b border-border/60 shadow-[0_4px_24px_rgba(0,0,0,0.12)] py-2.5"
           : "py-4 bg-transparent"
@@ -144,7 +144,7 @@ const Navbar = () => {
           </div>
         </div>
 
-        <div className="flex items-center gap-2 lg:hidden">
+        <div className="flex shrink-0 items-center gap-2 lg:hidden">
           <ThemeToggle />
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
