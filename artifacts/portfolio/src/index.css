@@ -249,3 +249,25 @@
 .animate-blink-cursor {
   animation: blink-cursor 0.8s step-end infinite;
 }
+
+/* Mobile layout: constrain the page, not the scrollable activity calendars. */
+@media (max-width: 1023px) {
+  html, body, #root { width: 100%; min-width: 0; max-width: 100%; }
+  html, body { overflow-x: clip; }
+  nav[aria-label="Primary"] { width: 100%; max-width: 100%; }
+  nav[aria-label="Primary"] > div:first-child { width: 100%; min-width: 0; }
+  nav[aria-label="Primary"] > div:first-child > div:last-child { flex-shrink: 0; }
+  main, main > section, footer { min-width: 0; max-width: 100%; }
+  main > section > div { min-width: 0; max-width: 100%; }
+  main .grid > *, footer .grid > * { min-width: 0; }
+  main .overflow-x-auto { min-width: 0; max-width: 100%; }
+  main .glass-card, main .stat-card { min-width: 0; overflow-wrap: anywhere; }
+  #contact li > .glass-card { min-width: 0; }
+}
+@media (max-width: 639px) {
+  .section-padding { padding-inline: 1rem; }
+  nav[aria-label="Primary"] > div:first-child { padding-inline: 1rem; }
+  #leetcode .stat-card { padding: 0.875rem; }
+  #leetcode .stat-card .tabular-nums { overflow-wrap: anywhere; }
+  #education .glass-card { padding: 1rem; }
+}
